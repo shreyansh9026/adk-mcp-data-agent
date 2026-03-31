@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCP Agent Connect</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+    <!-- Background animations -->
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+    
+    <div class="app-container">
+        <!-- Header Section -->
+        <header class="chat-header">
+            <div class="brand">
+                <div class="logo">
+                    <!-- SVG Logo representation -->
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="10" stroke="url(#paint0_linear)" stroke-width="2"/>
+                        <path d="M12 6V12L16 16" stroke="url(#paint0_linear)" stroke-width="2" stroke-linecap="round"/>
+                        <defs>
+                            <linearGradient id="paint0_linear" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#4facfe"/>
+                                <stop offset="1" stop-color="#00f2fe"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <h2>ADK Agent <span>MCP Connected</span></h2>
+            </div>
+            <div class="pulse-indicator">
+                <span class="status-dot"></span>
+                <span>System Online</span>
+            </div>
+        </header>
+
+        <!-- Main Chat Area -->
+        <main class="chat-main" id="chatArea">
+            <div class="message system">
+                <div class="message-content glass">
+                    <p>👋 Welcome! I am an MCP-enabled Gemini Agent.</p>
+                    <p>I am connected to an HR Database via open MCP protocols. You can ask me for details about employee ID 1, 2, or 3.</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Input Section -->
+        <section class="chat-input-area glass">
+            <form id="chatForm">
+                <input type="text" id="userInput" placeholder="Ask about employee 1, 2, or 3..." autocomplete="off">
+                <button type="submit" id="sendBtn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22 2L11 13" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </form>
+        </section>
+    </div>
+
+    <!-- Script loaded at bottom -->
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
